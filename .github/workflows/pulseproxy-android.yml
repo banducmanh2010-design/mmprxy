@@ -1,7 +1,7 @@
 name: PulseProxy Ephemeral Android APK
 on:
   push:
-    branches: [pulseproxy-ephemeral]
+    branches: [main, pulseproxy-ephemeral]
     paths: ['android-native/**', '.github/workflows/pulseproxy-android.yml']
   workflow_dispatch:
 permissions:
